@@ -46,7 +46,7 @@ a:hover { color: var(--forest); text-decoration-color: currentColor; }
   padding-block: 12px;
   border-bottom: 1px solid var(--line);
 }
-.wordmark { display: inline-flex; gap: 11px; align-items: center; font-size: 14px; font-weight: 700; letter-spacing: -.02em; text-decoration: none; }
+.wordmark { display: inline-flex; gap: 11px; align-items: center; font-size: 28px; font-weight: 700; letter-spacing: -.02em; text-decoration: none; }
 .wordmark-mark {
   display: grid; place-items: center; width: 31px; height: 31px;
   border: 1px solid var(--forest); border-radius: 50%; color: var(--forest);
@@ -166,7 +166,7 @@ h2 { margin-bottom: 0; font-family: var(--serif); font-size: clamp(36px, 4vw, 50
 
 @media (max-width: 430px) {
   .wrap, .site-header { width: calc(100% - 32px); }
-  .wordmark { gap: 7px; font-size: 12px; }
+  .wordmark { gap: 7px; font-size: 24px; }
   .wordmark-mark { width: 27px; height: 27px; }
   .header-links { gap: 13px; font-size: 10px; }
   h1 { font-size: 36px; }
