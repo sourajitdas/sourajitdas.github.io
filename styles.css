@@ -94,17 +94,13 @@ h2 { margin-bottom: 0; font-family: var(--serif); font-size: clamp(36px, 4vw, 50
 .section-intro { max-width: 500px; margin: 0 0 3px; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .research-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .research-card { position: relative; min-height: 310px; padding: 25px 25px 23px; background: var(--white); border: 1px solid rgba(24, 44, 46, .07); display: flex; flex-direction: column; align-items: flex-start; }
-.research-card-featured { background: var(--forest-dark); color: var(--white); }
-.research-card-featured .card-number, .research-card-featured p { color: #c5d5ca; }
 .card-number { color: #738781; font-family: var(--serif); font-size: 12px; letter-spacing: .08em; }
 .card-icon { height: 48px; width: 54px; margin: 15px 0 18px; color: var(--forest); }
-.research-card-featured .card-icon { color: var(--lime); }
 .graph-icon { position: relative; }
 .graph-icon::before, .graph-icon::after { content: ""; position: absolute; height: 1px; background: currentColor; transform-origin: left center; }
 .graph-icon::before { top: 18px; left: 11px; width: 32px; transform: rotate(25deg); }
 .graph-icon::after { top: 33px; left: 11px; width: 34px; transform: rotate(-28deg); }
 .graph-icon i, .graph-icon b { position: absolute; z-index: 1; width: 9px; height: 9px; border-radius: 50%; border: 2px solid currentColor; background: var(--white); }
-.research-card-featured .graph-icon i, .research-card-featured .graph-icon b { background: var(--forest-dark); }
 .graph-icon i:nth-child(1) { left: 6px; top: 13px; }
 .graph-icon i:nth-child(2) { left: 24px; top: 3px; }
 .graph-icon i:nth-child(3) { left: 39px; top: 31px; }
@@ -119,7 +115,6 @@ h2 { margin-bottom: 0; font-family: var(--serif); font-size: clamp(36px, 4vw, 50
 .research-card h3 { max-width: 230px; margin: 0 0 11px; font-family: var(--serif); font-size: 23px; font-weight: 500; line-height: 1.14; letter-spacing: -.025em; }
 .research-card p { margin-bottom: 19px; color: var(--muted); font-size: 12px; line-height: 1.72; }
 .topic-tag { margin-top: auto; padding-top: 11px; border-top: 1px solid rgba(24, 44, 46, .11); width: 100%; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-.research-card-featured .topic-tag { border-color: rgba(255, 255, 255, .24); color: #e0e9d9; }
 
 .publications-section { background: var(--paper); }
 .publication-heading { grid-template-columns: 1fr auto; align-items: end; margin-bottom: 27px; }
